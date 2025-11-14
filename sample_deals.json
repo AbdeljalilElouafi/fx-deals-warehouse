@@ -1,0 +1,23 @@
+[
+  {
+    "dealUniqueId": "FX100",
+    "fromCurrencyIsoCode": "USD",
+    "toCurrencyIsoCode": "CAD",
+    "dealTimestamp": "2025-11-13T10:30:00Z",
+    "dealAmount": 1500.00
+  },
+  {
+    "dealUniqueId": "FX101",
+    "fromCurrencyIsoCode": "EUR",
+    "toCurrencyIsoCode": "GBP",
+    "dealTimestamp": "2025-11-13T10:31:00Z",
+    "dealAmount": 5000.50
+  },
+  {
+    "dealUniqueId": "FX102",
+    "fromCurrencyIsoCode": "JPY",
+    "toCurrencyIsoCode": "USD",
+    "dealTimestamp": "2025-11-13T10:32:00Z",
+    "dealAmount": 1000000
+  }
+]
