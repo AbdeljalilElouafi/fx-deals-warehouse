@@ -1,6 +1,5 @@
-package com.fxdealswarehouse.fxdealswarehouse;
+package com.fxdealswarehouse;
 
-import com.fxdealswarehouse.FxDealsWarehouseApplication;
 import org.springframework.boot.SpringApplication;
 
 public class TestFxDealsWarehouseApplication {

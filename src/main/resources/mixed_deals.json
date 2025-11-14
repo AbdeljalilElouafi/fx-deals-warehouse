@@ -1,0 +1,29 @@
+[
+  {
+    "dealUniqueId": "FX_VALID_NEW",
+    "fromCurrencyIsoCode": "AUD",
+    "toCurrencyIsoCode": "NZD",
+    "dealTimestamp": "2025-11-13T11:00:00Z",
+    "dealAmount": 2500.00
+  },
+  {
+    "dealUniqueId": "FX100",
+    "fromCurrencyIsoCode": "USD",
+    "toCurrencyIsoCode": "CAD",
+    "dealTimestamp": "2025-11-13T10:30:00Z",
+    "dealAmount": 1500.00
+  },
+  {
+    "dealUniqueId": "FX_BAD_ISO",
+    "fromCurrencyIsoCode": "US",
+    "toCurrencyIsoCode": "CAD",
+    "dealTimestamp": "2025-11-13T11:01:00Z",
+    "dealAmount": 100.00
+  },
+  {
+    "dealUniqueId": "FX_NO_AMOUNT",
+    "fromCurrencyIsoCode": "CHF",
+    "toCurrencyIsoCode": "USD",
+    "dealTimestamp": "2025-11-13T11:02:00Z"
+  }
+]

@@ -1,4 +1,4 @@
-package com.fxdealswarehouse.fxdealswarehouse;
+package com.fxdealswarehouse;
 
 import org.springframework.boot.test.context.TestConfiguration;
 import org.springframework.boot.testcontainers.service.connection.ServiceConnection;

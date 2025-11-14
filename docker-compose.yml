@@ -1,0 +1,39 @@
+version: '3.8'
+
+services:
+  # PostgreSQL db service
+  postgres:
+    image: postgres:15
+    container_name: fx_postgres_db
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: fxdeals
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U user -d fxdeals"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Spring Boot application service
+  fx-deals-app:
+    build: .
+    container_name: fx_deals_app
+    ports:
+      - "8080:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy # just to wait for postgres to be healthy
+    environment:
+
+      SPRING_PROFILES_ACTIVE: docker
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/fxdeals
+      SPRING_DATASOURCE_USERNAME: user
+      SPRING_DATASOURCE_PASSWORD: password
+
+volumes:
+  postgres_data:
